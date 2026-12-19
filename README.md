@@ -21,8 +21,8 @@ BOM!
 | BZ1 | 1 | Buzzer | `Buzzer_Beeper:Buzzer_12x9.5RM7.6` | [`102-CMI-1275-85T-ND`](https://digikey.com) | $1.71 | $1.71 |
 | DISP1 | 1 | OLED_0.96_I2C | *(Plugs into J1)* | [`5032-333099-ND`](https://www.digikey.com/en/products/detail/soldered-electronics/333099/21720461) | $11.73 | $11.73 |
 | J1 | 1 | Conn_01x04 (OLED) | `Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical` | [`S7037-ND`](https://digikey.com) | $0.43 | $0.43 |
-| M1 | 1 | Module_XIAO-ESP32C3 | `RF_Module:MCU_Seeed_ESP32C3` | [`1597-113991054-ND`](https://digikey.com) | $5.21 | $5.21 |
-| SW1, SW2, SW3 | 3 | SW_Push | `Button_Switch_SMD:SW_SPST_PTS645` | [`CKN9112CT-ND`](https://digikey.com) | $0.36 | $1.08 |
+| M1 | 1 | Module_XIAO-ESP32C3 | `RF_Module:MCU_Seeed_ESP32C3` | [`1597-113991054-ND`](https://www.digikey.com/en/products/detail/seeed-technology-co-ltd/113991054/16652880?s=N4IgTCBcDaIIwFYCcB2AtHOBmJS4AYEAWNAOQBEQBdAXyA) | $5.21 | $5.21 |
+| SW1, SW2, SW3 | 3 | SW_Push | `Button_Switch_SMD:SW_SPST_PTS645` | [`CKN9112CT-ND`](https://www.digikey.com/en/products/detail/littelfuse-c-k/PTS645SM43SMTR92-LFS/1146840?s=N4IgTCBcDaIMIGkByBOAjGscAqBaJAIiALoC%2BQA) | $0.36 | $1.08 |
 | **Total** | **8** | | | | | **$20.71 USD** |
 
 
