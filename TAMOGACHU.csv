@@ -1,6 +1,7 @@
-"Reference","Qty","Value","DNP","Exclude from BOM","Exclude from Board","Footprint","Datasheet"
-"BT1","1","Battery_Cell","","","","Battery:BatteryHolder_LINX_BAT-HLD-012-SMT","~"
-"BZ1","1","Buzzer","","","","Buzzer_Beeper:Buzzer_12x9.5RM7.6","~"
-"J1","1","Conn_01x04","","","","Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical","~"
-"M1","1","Module_XIAO-ESP32C3","","","","RF_Module:MCU_Seeed_ESP32C3","https://wiki.seeedstudio.com/XIAO_ESP32C3_Getting_Started/"
-"SW1,SW2,SW3","3","SW_Push","","","","Button_Switch_SMD:SW_SPST_PTS645","~"
+Reference	Qty	Value	Footprint	DigiKey Part #	Unit Price (USD)	Ext. Price (USD)
+BT1	1	Battery_Cell	Battery:BatteryHolder_LINX_BAT-HLD-012-SMT	BAT-HLD-012-SMTCT-ND	0.55	0.55
+BZ1	1	Buzzer	Buzzer_Beeper:Buzzer_12x9.5RM7.6	102-CMI-1275-85T-ND	1.71	1.71
+DISP1	1	OLED_0.96_I2C		5032-333099-ND	11.73	11.73
+J1	1	Conn_01x04 (OLED)	Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical	S7037-ND	0.43	0.43
+M1	1	Module_XIAO-ESP32C3	RF_Module:MCU_Seeed_ESP32C3	1597-113991054-ND	5.21	5.21
+SW1, SW2, SW3	3	SW_Push	Button_Switch_SMD:SW_SPST_PTS645	CKN9112CT-ND	0.36	1.08
