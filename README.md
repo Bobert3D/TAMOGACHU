@@ -14,12 +14,16 @@ Images!!
 <img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/d76b49b0-c230-4577-951c-03be90aa3312" />
 
 BOM!
-| Reference   | Qty | Value               | Quantity | Exclude from BOM | Exclude from Board | Footprint                                                  | Part #                                                  | Price  |
-| ----------- | --- | ------------------- | --- | ---------------- | ------------------ | ---------------------------------------------------------- | ---------------------------------------------------------- |  |
-| BT1         | 1   | Battery_Cell        |  1  |                  |                    | Battery:BatteryHolder_LINX_BAT-HLD-012-SMT                 | BK-916-TR-ND                                               | $0.56 USD |
-| BZ1         | 1   | Buzzer              |  1  |                  |                    | Buzzer_Beeper:Buzzer_12x9.5RM7.6                           | 102-CMI-1275-85T-ND                                        | $1.71 USD |
-| J1          | 1   | Conn_01x04          |  1  |                  |                    | Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical | 35-PRPC002SAAN-RC-ND                                       | $0.10 USD |
-| M1          | 1   | Module_XIAO-ESP32C3 |  1  |                  |                    | RF_Module:MCU_Seeed_ESP32C3                                | 1597-113991054-ND                                          | $5.21 USD |
-| SW1,SW2,SW3 | 3   | SW_Push             |  3  |                  |                    | Button_Switch_SMD:SW_SPST_PTS645                           | CKN9112TR-ND                                               | $0.36 USD |
+
+| Reference | Qty | Value | Footprint | DigiKey Part # | Unit Price | Ext. Price |
+| :--- | :---: | :--- | :--- | :--- | :---: | :---: |
+| BT1 | 1 | Battery_Cell | `Battery:BatteryHolder_LINX_BAT-HLD-012-SMT` | [`BAT-HLD-012-SMTCT-ND`](https://digikey.com) | $0.55 | $0.55 |
+| BZ1 | 1 | Buzzer | `Buzzer_Beeper:Buzzer_12x9.5RM7.6` | [`102-CMI-1275-85T-ND`](https://digikey.com) | $1.71 | $1.71 |
+| DISP1 | 1 | OLED_0.96_I2C | *(Plugs into J1)* | [`5032-333099-ND`](https://www.digikey.com/en/products/detail/soldered-electronics/333099/21720461) | $11.73 | $11.73 |
+| J1 | 1 | Conn_01x04 (OLED) | `Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical` | [`S7037-ND`](https://digikey.com) | $0.43 | $0.43 |
+| M1 | 1 | Module_XIAO-ESP32C3 | `RF_Module:MCU_Seeed_ESP32C3` | [`1597-113991054-ND`](https://digikey.com) | $5.21 | $5.21 |
+| SW1, SW2, SW3 | 3 | SW_Push | `Button_Switch_SMD:SW_SPST_PTS645` | [`CKN9112CT-ND`](https://digikey.com) | $0.36 | $1.08 |
+| **Total** | **8** | | | | | **$20.71 USD** |
+
 
 
